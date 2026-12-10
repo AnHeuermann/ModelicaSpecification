@@ -140,6 +140,7 @@ sympy-plots-for-*.tex/
 *.sav
 
 *.html
+!.CI/index.template.html
 
 *.cache
 
